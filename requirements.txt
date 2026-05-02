@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+sounddevice
+scipy
+SpeechRecognition
+pyttsx3
+jinja2
+python-multipart
